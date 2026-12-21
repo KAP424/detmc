@@ -20,7 +20,7 @@ jobs:
         run: |
           lake env lean Audit.lean
           lake env lean Tests/Kramers.lean
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Check synthesized witnesses, rejected instances and numerical identities
