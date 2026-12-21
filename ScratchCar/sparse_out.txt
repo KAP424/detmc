@@ -1,0 +1,448 @@
+﻿Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Detmc\UVJProductSparse.lean:61:2: error: unsolved goals
+case h1
+A B C : CMat 16
+i j : Fin 16
+⊢ ∑ x, (A.1 i x * C.1 x j + B.1 i x * C.1 x j) - ∑ x, (A.2 i x * C.2 x j + B.2 i x * C.2 x j) =
+    ∑ x, A.1 i x * C.1 x j - ∑ x, A.2 i x * C.2 x j + ∑ x, B.1 i x * C.1 x j - ∑ x, B.2 i x * C.2 x j
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Detmc\UVJProductSparse.lean:65:2: error: unsolved goals
+case h2
+A B C : CMat 16
+i j : Fin 16
+⊢ ∑ x, (A.1 i x * C.2 x j + B.1 i x * C.2 x j) + ∑ x, (A.2 i x * C.1 x j + B.2 i x * C.1 x j) =
+    ∑ x, A.1 i x * C.2 x j + ∑ x, A.2 i x * C.1 x j + ∑ x, B.1 i x * C.2 x j + ∑ x, B.2 i x * C.1 x j
+Detmc\UVJProductSparse.lean:63:6: warning: This simp argument is unused:
+  Finset.sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cmatMul, cmatAdd, Matrix.mul_apply, Matrix.sub_apply, Matrix.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:67:6: warning: This simp argument is unused:
+  Finset.sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cmatMul, cmatAdd, Matrix.mul_apply, Matrix.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Detmc\UVJProductSparse.lean:74:2: error: unsolved goals
+case h1
+A B C : CMat 16
+i j : Fin 16
+⊢ ∑ x, (A.1 i x * B.1 x j + A.1 i x * C.1 x j) - ∑ x, (A.2 i x * B.2 x j + A.2 i x * C.2 x j) =
+    ∑ x, A.1 i x * B.1 x j - ∑ x, A.2 i x * B.2 x j + ∑ x, A.1 i x * C.1 x j - ∑ x, A.2 i x * C.2 x j
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Detmc\UVJProductSparse.lean:78:2: error: unsolved goals
+case h2
+A B C : CMat 16
+i j : Fin 16
+⊢ ∑ x, (A.1 i x * B.2 x j + A.1 i x * C.2 x j) + ∑ x, (A.2 i x * B.1 x j + A.2 i x * C.1 x j) =
+    ∑ x, A.1 i x * B.2 x j + ∑ x, A.2 i x * B.1 x j + ∑ x, A.1 i x * C.2 x j + ∑ x, A.2 i x * C.1 x j
+Detmc\UVJProductSparse.lean:76:6: warning: This simp argument is unused:
+  Finset.sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cmatMul, cmatAdd, Matrix.mul_apply, Matrix.sub_apply, Matrix.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:80:6: warning: This simp argument is unused:
+  Finset.sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cmatMul, cmatAdd, Matrix.mul_apply, Matrix.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:94:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:98:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:113:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Detmc\UVJProductSparse.lean:113:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Detmc\UVJProductSparse.lean:115:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:122:66: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:131:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:132:30: error: Application type mismatch: The argument
+  Finset.mem_univ a
+has type
+  a ∈ Finset.univ
+but is expected to have type
+  ¬b ∉ Finset.univ
+in the application
+  absurd h (Finset.mem_univ a)
+Detmc\UVJProductSparse.lean:135:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:126:82: error: unsolved goals
+case h₁
+a b : Fin 16
+f : Fin 16 → Fin 16 → ℚ
+⊢ a ∉ Finset.univ → (∑ j, if a = a ∧ b = j then f a j else 0) = 0
+Detmc\UVJProductSparse.lean:150:16: error: unsolved goals
+case cons
+b a : ℚ
+t : List ℚ
+ih : b * t.sum = (List.map (fun x => b * x) t).sum
+⊢ b * a + (List.map (fun x => b * x) t).sum = (b * a :: List.map (fun x => b * x) t).sum
+Detmc\UVJProductSparse.lean:162:21: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  A a + B a
+in the target expression
+  A a + (List.map A t).sum + (B a + (List.map B t).sum) = C a + (List.map C t).sum
+
+case cons
+A B C : SparseEntry → ℚ
+a : SparseEntry
+t : List SparseEntry
+ih : (∀ x ∈ t, A x + B x = C x) → (List.map A t).sum + (List.map B t).sum = (List.map C t).sum
+h : ∀ x ∈ a :: t, A x + B x = C x
+h1 : A a + B a = C a
+h2 : (List.map A t).sum + (List.map B t).sum = (List.map C t).sum
+⊢ A a + (List.map A t).sum + (B a + (List.map B t).sum) = C a + (List.map C t).sum
+Detmc\UVJProductSparse.lean:176:2: error: unsolved goals
+case h1
+s t : Sparse16
+i j : Fin 16
+⊢ (List.map (fun e => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0) s).sum +
+      (List.map (fun e => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0) t).sum =
+    of
+      (fun i j =>
+        (List.map (fun e => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0) s).sum +
+          (List.map (fun e => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0) t).sum)
+      i j
+Detmc\UVJProductSparse.lean:178:2: error: unsolved goals
+case h2
+s t : Sparse16
+i j : Fin 16
+⊢ (List.map (fun e => if e.1.1 = i ∧ e.1.2 = j then e.2.2 else 0) s).sum +
+      (List.map (fun e => if e.1.1 = i ∧ e.1.2 = j then e.2.2 else 0) t).sum =
+    of
+      (fun i j =>
+        (List.map (fun e => if e.1.1 = i ∧ e.1.2 = j then e.2.2 else 0) s).sum +
+          (List.map (fun e => if e.1.1 = i ∧ e.1.2 = j then e.2.2 else 0) t).sum)
+      i j
+Detmc\UVJProductSparse.lean:198:63: error: unsolved goals
+A : CMat 16
+e : SparseEntry
+t : List SparseEntry
+ih : innerQ (smatOf t) A = (List.map (fun e => e.2.1 * A.1 e.1.1 e.1.2 + e.2.2 * A.2 e.1.1 e.1.2) t).sum
+⊢ ∑ x,
+      ∑ x_1,
+        ((if e.1.1 = x ∧ e.1.2 = x_1 then e.2.1 * A.1 x x_1 else 0) +
+          if e.1.1 = x ∧ e.1.2 = x_1 then e.2.2 * A.2 x x_1 else 0) =
+    e.2.1 * A.1 e.1.1 e.1.2 + e.2.2 * A.2 e.1.1 e.1.2
+Detmc\UVJProductSparse.lean:199:28: warning: This simp argument is unused:
+  Matrix.of_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [smatOf, innerQ, List.map_cons, List.sum_cons, List.map_nil, List.sum_nil, add_zero,
+    sum_pair_ite' e.1.1 e.1.2
+        (fun i j =>
+          (if e.1.1 = i ∧ e.1.2 = j then e.2.1 else (0 : ℚ)) * A.1 i j +
+            (if e.1.1 = i ∧ e.1.2 = j then e.2.2 else (0 : ℚ)) * A.2 i j)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:201:8: warning: This simp argument is unused:
+  sum_pair_ite' e.1.1 e.1.2
+        (fun i j =>
+          (if e.1.1 = i ∧ e.1.2 = j then e.2.1 else (0 : ℚ)) * A.1 i j +
+            (if e.1.1 = i ∧ e.1.2 = j then e.2.2 else (0 : ℚ)) * A.2 i j)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [smatOf, innerQ, Matrix.of_apply, List.map_cons, List.sum_cons, List.map_nil, List.sum_nil, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:222:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?b * List.sum ?l
+in the target expression
+  e.2.1 * (smatOf t).1 e.1.1 e.1.2 =
+    (List.map (fun f => if e.1.1 = f.1.1 ∧ e.1.2 = f.1.2 then e.2.1 * f.2.1 else 0) t).sum
+
+s t : Sparse16
+e : SparseEntry
+x✝ : e ∈ s
+⊢ e.2.1 * (smatOf t).1 e.1.1 e.1.2 =
+    (List.map (fun f => if e.1.1 = f.1.1 ∧ e.1.2 = f.1.2 then e.2.1 * f.2.1 else 0) t).sum
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    (smatOf t).1 e.1.1
+Detmc\UVJProductSparse.lean:229:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?b * List.sum ?l
+in the target expression
+  e.2.2 * (smatOf t).2 e.1.1 e.1.2 =
+    (List.map (fun f => if e.1.1 = f.1.1 ∧ e.1.2 = f.1.2 then e.2.2 * f.2.2 else 0) t).sum
+
+s t : Sparse16
+e : SparseEntry
+x✝ : e ∈ s
+h1 :
+  e.2.1 * (smatOf t).1 e.1.1 e.1.2 =
+    (List.map (fun f => if e.1.1 = f.1.1 ∧ e.1.2 = f.1.2 then e.2.1 * f.2.1 else 0) t).sum
+⊢ e.2.2 * (smatOf t).2 e.1.1 e.1.2 =
+    (List.map (fun f => if e.1.1 = f.1.1 ∧ e.1.2 = f.1.2 then e.2.2 * f.2.2 else 0) t).sum
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    (smatOf t).2 e.1.1
+Detmc\UVJProductSparse.lean:268:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ k, (if e.1.1 = i ∧ e.1.2 = k then e.2.1 else 0) * if f.1.1 = k ∧ f.1.2 = j then f.2.1 else 0
+in the target expression
+  ((fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0) * fun i j => if f.1.1 = i ∧ f.1.2 = j then f.2.1 else 0) i
+        j -
+      ((fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.2 else 0) * fun i j => if f.1.1 = i ∧ f.1.2 = j then f.2.2 else 0)
+        i j =
+    if e.1.1 = i ∧ e.1.2 = f.1.1 ∧ f.1.2 = j then e.2.1 * f.2.1 - e.2.2 * f.2.2 else 0
+
+e f : SparseEntry
+i j : Fin 16
+⊢ ((fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0) * fun i j => if f.1.1 = i ∧ f.1.2 = j then f.2.1 else 0) i
+        j -
+      ((fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.2 else 0) * fun i j => if f.1.1 = i ∧ f.1.2 = j then f.2.2 else 0)
+        i j =
+    if e.1.1 = i ∧ e.1.2 = f.1.1 ∧ f.1.2 = j then e.2.1 * f.2.1 - e.2.2 * f.2.2 else 0
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0
+  has type
+    Fin 16 → Fin 16 → ℚ
+  but is expected to have type
+    RMat 16
+  in the application
+    HMul.hMul fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0
+Detmc\UVJProductSparse.lean:278:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Detmc\UVJProductSparse.lean:283:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Detmc\UVJProductSparse.lean:283:24: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Detmc\UVJProductSparse.lean:284:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:285:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:287:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:288:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:297:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ k, (if e.1.1 = i ∧ e.1.2 = k then e.2.1 else 0) * if f.1.1 = k ∧ f.1.2 = j then f.2.2 else 0
+in the target expression
+  ((fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0) * fun i j => if f.1.1 = i ∧ f.1.2 = j then f.2.2 else 0) i
+        j +
+      ((fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.2 else 0) * fun i j => if f.1.1 = i ∧ f.1.2 = j then f.2.1 else 0)
+        i j =
+    if e.1.1 = i ∧ e.1.2 = f.1.1 ∧ f.1.2 = j then e.2.1 * f.2.2 + e.2.2 * f.2.1 else 0
+
+e f : SparseEntry
+i j : Fin 16
+⊢ ((fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0) * fun i j => if f.1.1 = i ∧ f.1.2 = j then f.2.2 else 0) i
+        j +
+      ((fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.2 else 0) * fun i j => if f.1.1 = i ∧ f.1.2 = j then f.2.1 else 0)
+        i j =
+    if e.1.1 = i ∧ e.1.2 = f.1.1 ∧ f.1.2 = j then e.2.1 * f.2.2 + e.2.2 * f.2.1 else 0
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0
+  has type
+    Fin 16 → Fin 16 → ℚ
+  but is expected to have type
+    RMat 16
+  in the application
+    HMul.hMul fun i j => if e.1.1 = i ∧ e.1.2 = j then e.2.1 else 0
+Detmc\UVJProductSparse.lean:307:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Detmc\UVJProductSparse.lean:312:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Detmc\UVJProductSparse.lean:312:24: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Detmc\UVJProductSparse.lean:313:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:314:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:316:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:317:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Detmc\UVJProductSparse.lean:266:34: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [smatOf, cmatMul, Matrix.sub_apply, List.map_cons, List.sum_cons, List.map_nil, List.sum_nil,
+    add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:295:34: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [smatOf, cmatMul, Matrix.add_apply, List.map_cons, List.sum_cons, List.map_nil, List.sum_nil,
+    add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:327:6: warning: This simp argument is unused:
+  Matrix.mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowSprod, List.map_nil, List.flatten_nil, smatOf_nil, cmatMul, Matrix.sub_apply, Matrix.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:327:23: warning: This simp argument is unused:
+  Matrix.sub_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowSprod, List.map_nil, List.flatten_nil, smatOf_nil, cmatMul, Matrix.mul_zero, Matrix.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:327:41: warning: This simp argument is unused:
+  Matrix.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowSprod, List.map_nil, List.flatten_nil, smatOf_nil, cmatMul, Matrix.mul_zero, Matrix.sub_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:337:61: warning: This simp argument is unused:
+  Matrix.zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sprod, List.flatMap_nil, smatOf_nil, cmatMul, Matrix.sub_apply, Matrix.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:338:6: warning: This simp argument is unused:
+  Matrix.sub_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sprod, List.flatMap_nil, smatOf_nil, cmatMul, Matrix.zero_mul, Matrix.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:338:24: warning: This simp argument is unused:
+  Matrix.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sprod, List.flatMap_nil, smatOf_nil, cmatMul, Matrix.zero_mul, Matrix.sub_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Detmc\UVJProductSparse.lean:383:15: warning: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Detmc\UVJProductSparse.lean:389:2: error: Tactic `decide` failed to reduce
+  @decide
+    (∀ (i j : Fin 4) (x y : Fin 16), bil i j x y = (smatOf (bilCache i j)).1 x y ∧ (smatOf (bilCache i j)).2 x y = 0)
+    decBilEntries
+to `true` or `false`.
+
+After unfolding the instances `decidable_of_decidable_of_iff`, `decidable_of_iff`, `instDecidableAnd`, `instDecidableEqRat`, `isTrue`, `Int.decEq`, `Int.instDecidableEq`, `Nat.decidableBallLT`, `Nat.decidableForallFin`, `instDecidableEqRat.decEq`, and `decBilEntries`, reduction got stuck at
+  match
+    (((fun i => (fun j => (ann ⟨0, ⋯⟩)ᵀ ⟨0, ⋯⟩ j) i * (fun j => ann ⟨0, ⋯⟩ j ⟨0, ⋯⟩) i) ((fun i => i) ⟨0, ⋯⟩)).add
+        (List.foldr (fun x1 x2 => x1 + x2) 0
+          (List.map (fun i => (fun j => (ann ⟨0, ⋯⟩)ᵀ ⟨0, ⋯⟩ j) i * (fun j => ann ⟨0, ⋯⟩ j ⟨0, ⋯⟩) i)
+            ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨1, ⋯⟩
+              ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨2, ⋯⟩
+                ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨3, ⋯⟩
+                  ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨4, ⋯⟩
+                    ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨5, ⋯⟩
+                      ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨6, ⋯⟩
+                        ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨7, ⋯⟩
+                          ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨8, ⋯⟩
+                            ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨9, ⋯⟩
+                              ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨10, ⋯⟩
+                                ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨11, ⋯⟩
+                                  ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨12, ⋯⟩
+                                    ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨13, ⋯⟩
+                                      ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨14, ⋯⟩
+                                        ((fun x1 x2 => (fun i => i) x1 :: x2) ⟨15, ⋯⟩ [])))))))))))))))))).num,
+    (((fun e => if e.1.1 = ⟨0, ⋯⟩ ∧ e.1.2 = ⟨0, ⋯⟩ then e.2.1 else 0) (E 1 1 1 0)).add
+        (List.foldr (fun x1 x2 => x1 + x2) 0
+          (List.map (fun e => if e.1.1 = ⟨0, ⋯⟩ ∧ e.1.2 = ⟨0, ⋯⟩ then e.2.1 else 0)
+            [E 3 3 1 0, E 5 5 1 0, E 7 7 1 0, E 9 9 1 0, E 11 11 1 0, E 13 13 1 0, E 15 15 1 0]))).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+Detmc\UVJProductSparse.lean:396:2: error: unsolved goals
+case h2
+i j : Fin 4
+x y : Fin 16
+⊢ 0 x y = 0

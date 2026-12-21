@@ -1,0 +1,12 @@
+/.lake
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+/Generated.lean
+
+# local editor / OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

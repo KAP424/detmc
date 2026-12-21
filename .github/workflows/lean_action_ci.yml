@@ -1,0 +1,31 @@
+name: Lean Action CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read # Read access to repository contents
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - uses: actions/checkout@v7
+      - uses: leanprover/lean-action@v1
+      - name: Check proof dependencies and Kramers regressions
+        run: |
+          lake env lean Audit.lean
+          lake env lean Tests/Kramers.lean
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check synthesized witnesses, rejected instances and numerical identities
+        env:
+          DETMC_LEAN: '1'
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pytest -q Tests

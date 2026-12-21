@@ -1,0 +1,4 @@
+# Only --numeric and the tests need these. The exact certificate CLI uses the stdlib.
+numpy>=1.21
+scipy>=1.8
+pytest>=7

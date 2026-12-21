@@ -1,0 +1,616 @@
+{
+ "C0": {
+  "car_relations": true,
+  "kramers_RRstar_minusI": true,
+  "number_ops_idempotent": true,
+  "occupation_anchors": {
+   "N|up,0>": {
+    "value": "1",
+    "want": "1",
+    "ok": true
+   },
+   "M|up,0>": {
+    "value": "0",
+    "want": "0",
+    "ok": true
+   },
+   "N|ud,0>": {
+    "value": "2",
+    "want": "2",
+    "ok": true
+   },
+   "M|ud,0>": {
+    "value": "0",
+    "want": "0",
+    "ok": true
+   },
+   "D|ud,0>": {
+    "value": "1",
+    "want": "1",
+    "ok": true
+   },
+   "N|u,u>": {
+    "value": "2",
+    "want": "2",
+    "ok": true
+   },
+   "M|u,u>": {
+    "value": "1",
+    "want": "1",
+    "ok": true
+   },
+   "SSsum|u,u>": {
+    "value": "1/4",
+    "want": "1/4",
+    "ok": true
+   },
+   "M|u,d>": {
+    "value": "1",
+    "want": "1",
+    "ok": true
+   },
+   "SSsum|u,d>": {
+    "value": "-1/4",
+    "want": "-1/4",
+    "ok": true
+   },
+   "N|ud,ud>": {
+    "value": "4",
+    "want": "4",
+    "ok": true
+   },
+   "M|ud,ud>": {
+    "value": "4",
+    "want": "4",
+    "ok": true
+   },
+   "D|ud,ud>": {
+    "value": "2",
+    "want": "2",
+    "ok": true
+   },
+   "L2|ud,ud>": {
+    "value": "0",
+    "want": "0",
+    "ok": true
+   },
+   "L2|ud,0>": {
+    "value": "4",
+    "want": "4",
+    "ok": true
+   },
+   "SSsum|ud,ud>": {
+    "value": "0",
+    "want": "0",
+    "ok": true
+   }
+  },
+  "anchors_ok": true
+ },
+ "C1": {
+  "density_point_exact": true,
+  "density_point_residual": 0.0,
+  "density_square_identity_N2L2_4M": true,
+  "u74_point_exact": true,
+  "u74_point_residual": 0.0
+ },
+ "C2": {
+  "class0": {
+   "Sig_x": "anticomm",
+   "Sig_y": "anticomm",
+   "Sig_z": "anticomm",
+   "Del_x": "comm",
+   "Del_y": "comm",
+   "Del_z": "comm",
+   "N_field": "comm",
+   "L_field": "anticomm",
+   "Qx_bond": "comm",
+   "Qy_current": "comm",
+   "Hop": "comm",
+   "Qx_sigx": "anticomm",
+   "Qx_sigy": "anticomm",
+   "Qx_sigz": "anticomm",
+   "Qy_sigx": "anticomm",
+   "Qy_sigy": "anticomm",
+   "Qy_sigz": "anticomm"
+  },
+  "class1": {
+   "Sig_x": "anticomm",
+   "Sig_y": "comm",
+   "Sig_z": "comm",
+   "Del_x": "comm",
+   "Del_y": "anticomm",
+   "Del_z": "anticomm",
+   "N_field": "comm",
+   "L_field": "anticomm",
+   "Qx_bond": "anticomm",
+   "Qy_current": "anticomm",
+   "Hop": "anticomm",
+   "Qx_sigx": "comm",
+   "Qx_sigy": "anticomm",
+   "Qx_sigz": "anticomm",
+   "Qy_sigx": "comm",
+   "Qy_sigy": "anticomm",
+   "Qy_sigz": "anticomm"
+  },
+  "class2": {
+   "Sig_x": "comm",
+   "Sig_y": "anticomm",
+   "Sig_z": "comm",
+   "Del_x": "anticomm",
+   "Del_y": "comm",
+   "Del_z": "anticomm",
+   "N_field": "comm",
+   "L_field": "anticomm",
+   "Qx_bond": "anticomm",
+   "Qy_current": "anticomm",
+   "Hop": "anticomm",
+   "Qx_sigx": "anticomm",
+   "Qx_sigy": "comm",
+   "Qx_sigz": "anticomm",
+   "Qy_sigx": "anticomm",
+   "Qy_sigy": "comm",
+   "Qy_sigz": "anticomm"
+  },
+  "class3": {
+   "Sig_x": "comm",
+   "Sig_y": "comm",
+   "Sig_z": "anticomm",
+   "Del_x": "anticomm",
+   "Del_y": "anticomm",
+   "Del_z": "comm",
+   "N_field": "comm",
+   "L_field": "anticomm",
+   "Qx_bond": "anticomm",
+   "Qy_current": "anticomm",
+   "Hop": "anticomm",
+   "Qx_sigx": "anticomm",
+   "Qx_sigy": "anticomm",
+   "Qx_sigz": "comm",
+   "Qy_sigx": "anticomm",
+   "Qy_sigy": "anticomm",
+   "Qy_sigz": "comm"
+  }
+ },
+ "C3": {
+  "identity_exact": true,
+  "identity_residual": 0.0,
+  "fields_admissible_class0": true,
+  "combined_exact": true,
+  "combined_residual": 0.0,
+  "lambda_control_minus_1/8_breaks": true,
+  "lambda_control_plus_1/8_breaks": true,
+  "class_scan": {
+   "class0": true,
+   "class1": false,
+   "class2": false,
+   "class3": false
+  }
+ },
+ "C4": {
+  "identity": {
+   "x": {
+    "exact": true,
+    "residual": 0.0
+   },
+   "y": {
+    "exact": true,
+    "residual": 0.0
+   },
+   "z": {
+    "exact": true,
+    "residual": 0.0
+   }
+  },
+  "class_scan_kx": {
+   "class0": true,
+   "class1": false,
+   "class2": false,
+   "class3": false
+  },
+  "combined_kx_exact_class0": true,
+  "combined_kx_residual": 0.0,
+  "lambda_control_plus_1/8_breaks": true,
+  "lambda_control_minus_1/8_breaks": true,
+  "combined_ky_exact": true,
+  "class_scan_ky": {
+   "class0": true,
+   "class1": false,
+   "class2": false,
+   "class3": false
+  },
+  "combined_kz_exact": true,
+  "class_scan_kz": {
+   "class0": true,
+   "class1": false,
+   "class2": false,
+   "class3": false
+  }
+ },
+ "C5": {
+  "per_class_agreement": {
+   "class0": {
+    "agree": 686,
+    "compared": 686,
+    "skipped": 0,
+    "positive": 40
+   },
+   "class1": {
+    "agree": 686,
+    "compared": 686,
+    "skipped": 0,
+    "positive": 40
+   },
+   "class2": {
+    "agree": 686,
+    "compared": 686,
+    "skipped": 0,
+    "positive": 84
+   },
+   "class3": {
+    "agree": 686,
+    "compared": 686,
+    "skipped": 0,
+    "positive": 60
+   }
+  },
+  "mismatches": [],
+  "negative_examples": {
+   "iso_1_1_16o3_outside_all_classes": true,
+   "xyz_1_m1_outside_all_classes": true
+  },
+  "control_J5_superposition_family": {
+   "class0": false,
+   "class1": false,
+   "class2": false,
+   "class3": false
+  }
+ },
+ "C6": [
+  {
+   "name": "calib_density_U0_Vm1_J0",
+   "gh_max_residual": 2.1521301062951004e-16,
+   "trace_det_max_residual": 1.8990218966144428e-15,
+   "min_real_det": 1.871248657585836,
+   "negative_det_count": 0,
+   "seed": 17,
+   "samples": 64,
+   "slices": 4,
+   "dt": 0.125
+  },
+  {
+   "name": "calib_U74_Vm1_J1",
+   "gh_max_residual": 4.661091520084595e-16,
+   "trace_det_max_residual": 1.1991471251189034e-14,
+   "min_real_det": 0.6758742264180232,
+   "negative_det_count": 0,
+   "seed": 17,
+   "samples": 64,
+   "slices": 4,
+   "dt": 0.125
+  },
+  {
+   "name": "t8_iso_combined_U1_V1_J16o3",
+   "gh_max_residual": 7.02609265636699e-16,
+   "trace_det_max_residual": 5.544103904988354e-15,
+   "min_real_det": 3.6086137521559736,
+   "negative_det_count": 0,
+   "seed": 17,
+   "samples": 64,
+   "slices": 4,
+   "dt": 0.125
+  },
+  {
+   "name": "t8_xyz_combined_U1_Vm1",
+   "gh_max_residual": 4.686667536763869e-16,
+   "trace_det_max_residual": 8.185902020263794e-15,
+   "min_real_det": 3.0347536935625943,
+   "negative_det_count": 0,
+   "seed": 17,
+   "samples": 64,
+   "slices": 4,
+   "dt": 0.125
+  }
+ ],
+ "C7": {
+  "tau0|sig0": {
+   "clean": true,
+   "U": "2",
+   "V": "2",
+   "J": [
+    "0",
+    "0",
+    "0"
+   ],
+   "N": "1",
+   "n1": "0",
+   "n2": "0"
+  },
+  "tau0|sigx": {
+   "clean": true,
+   "U": "-2",
+   "V": "0",
+   "J": [
+    "8",
+    "0",
+    "0"
+   ],
+   "N": "1",
+   "n1": "0",
+   "n2": "0"
+  },
+  "tau0|sigy": {
+   "clean": true,
+   "U": "-2",
+   "V": "0",
+   "J": [
+    "0",
+    "8",
+    "0"
+   ],
+   "N": "1",
+   "n1": "0",
+   "n2": "0"
+  },
+  "tau0|sigz": {
+   "clean": true,
+   "U": "-2",
+   "V": "0",
+   "J": [
+    "0",
+    "0",
+    "8"
+   ],
+   "N": "1",
+   "n1": "0",
+   "n2": "0"
+  },
+  "taux|sig0": {
+   "clean": false
+  },
+  "taux|sigx": {
+   "clean": false
+  },
+  "taux|sigy": {
+   "clean": false
+  },
+  "taux|sigz": {
+   "clean": false
+  },
+  "tauy|sig0": {
+   "clean": false
+  },
+  "tauy|sigx": {
+   "clean": false
+  },
+  "tauy|sigy": {
+   "clean": false
+  },
+  "tauy|sigz": {
+   "clean": false
+  },
+  "tauz|sig0": {
+   "clean": true,
+   "U": "2",
+   "V": "-2",
+   "J": [
+    "0",
+    "0",
+    "0"
+   ],
+   "N": "1",
+   "n1": "0",
+   "n2": "0"
+  },
+  "tauz|sigx": {
+   "clean": true,
+   "U": "-2",
+   "V": "0",
+   "J": [
+    "-8",
+    "0",
+    "0"
+   ],
+   "N": "1",
+   "n1": "0",
+   "n2": "0"
+  },
+  "tauz|sigy": {
+   "clean": true,
+   "U": "-2",
+   "V": "0",
+   "J": [
+    "0",
+    "-8",
+    "0"
+   ],
+   "N": "1",
+   "n1": "0",
+   "n2": "0"
+  },
+  "tauz|sigz": {
+   "clean": true,
+   "U": "-2",
+   "V": "0",
+   "J": [
+    "0",
+    "0",
+    "-8"
+   ],
+   "N": "1",
+   "n1": "0",
+   "n2": "0"
+  }
+ },
+ "C8": {
+  "isotropic_interaction_invariant": true,
+  "isotropic_residual": 0.0,
+  "anisotropic_interaction_invariant": true,
+  "tau_z_flips_hopping": true,
+  "note": "Conjecture support only: the twirled interaction stays equal to the target iff the target is twirl-invariant; PSD preservation of a twirled Gram form is immediate from convexity, but the passage from a twirled interaction to an admissible Kramers-class decomposition is NOT proven here."
+ },
+ "C9": {
+  "benchmarks": {
+   "iso_1_1_16o3": {
+    "criterion": true,
+    "conditions": [
+     true,
+     true,
+     true
+    ],
+    "exact_R2": {
+     "class0": {
+      "feasible": true,
+      "rows_exact": true,
+      "witness_verified": true
+     },
+     "class1": {
+      "feasible": false,
+      "confirmed_exact": true
+     },
+     "class2": {
+      "feasible": false,
+      "confirmed_exact": true
+     },
+     "class3": {
+      "feasible": false,
+      "confirmed_exact": true
+     }
+    },
+    "recipe": {
+     "h": "1",
+     "r": [
+      "0",
+      "0",
+      "0"
+     ],
+     "residual_V": "0",
+     "residual_J": [
+      "4/3",
+      "4/3",
+      "4/3"
+     ],
+     "pairs_operator_exact": true,
+     "residual_eight_square": {
+      "class0": true,
+      "class1": false,
+      "class2": false,
+      "class3": false
+     }
+    }
+   },
+   "xyz_1_m1": {
+    "criterion": true,
+    "conditions": [
+     true,
+     true,
+     true
+    ],
+    "exact_R2": {
+     "class0": {
+      "feasible": true,
+      "rows_exact": true,
+      "witness_verified": true
+     },
+     "class1": {
+      "feasible": false,
+      "confirmed_exact": true
+     },
+     "class2": {
+      "feasible": false,
+      "confirmed_exact": true
+     },
+     "class3": {
+      "feasible": false,
+      "confirmed_exact": true
+     }
+    },
+    "recipe": {
+     "h": "0",
+     "r": [
+      "2/3",
+      "0",
+      "0"
+     ],
+     "residual_V": "-1/3",
+     "residual_J": [
+      "0",
+      "8/3",
+      "8/3"
+     ],
+     "pairs_operator_exact": true,
+     "residual_eight_square": {
+      "class0": true,
+      "class1": false,
+      "class2": false,
+      "class3": false
+     }
+    }
+   },
+   "teeth_1_1_4": {
+    "criterion": false,
+    "conditions": [
+     true,
+     true,
+     false
+    ],
+    "exact_R2": {
+     "class0": {
+      "feasible": false,
+      "confirmed_exact": true
+     },
+     "class1": {
+      "feasible": false,
+      "confirmed_exact": true
+     },
+     "class2": {
+      "feasible": false,
+      "confirmed_exact": true
+     },
+     "class3": {
+      "feasible": false,
+      "confirmed_exact": true
+     }
+    },
+    "recipe": {
+     "h": "1",
+     "r": [
+      "0",
+      "0",
+      "0"
+     ],
+     "residual_V": "0",
+     "residual_J": [
+      "0",
+      "0",
+      "0"
+     ],
+     "pairs_operator_exact": true,
+     "residual_eight_square": {
+      "class0": false,
+      "class1": false,
+      "class2": false,
+      "class3": false
+     }
+    }
+   }
+  },
+  "grid_agreement": {
+   "R1": {
+    "rows": 250,
+    "class0_positive": 28,
+    "union_positive": 40,
+    "criterion_agree_class0": null
+   },
+   "R2": {
+    "rows": 250,
+    "class0_positive": 73,
+    "union_positive": 125,
+    "criterion_agree_class0": 250
+   }
+  },
+  "mismatches": [],
+  "exact_confirmations": 2,
+  "exact_refutations": 10
+ }
+}
